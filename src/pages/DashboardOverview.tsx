@@ -59,38 +59,50 @@ export default function DashboardOverview() {
   if (error) return <DashboardError error={error} onRetry={fetchAll} />;
 
   const handleCreateStammdaten = async (fields: Stammdaten['fields']) => {
-    await LivingAppsService.createStammdatenEntry(fields);
-    fetchAll();
+    try {
+      await LivingAppsService.createStammdatenEntry(fields);
+      fetchAll();
+    } catch { /* errorbus:emit already dispatched by callApi */ }
   };
   const handleUpdateStammdaten = async (fields: Stammdaten['fields']) => {
     if (!editStammdaten) return;
-    await LivingAppsService.updateStammdatenEntry(editStammdaten.record_id, fields);
-    fetchAll();
-    setEditStammdaten(null);
+    try {
+      await LivingAppsService.updateStammdatenEntry(editStammdaten.record_id, fields);
+      fetchAll();
+      setEditStammdaten(null);
+    } catch { /* errorbus:emit already dispatched by callApi */ }
   };
   const handleDeleteStammdaten = async () => {
     if (!deleteStammdaten) return;
-    await LivingAppsService.deleteStammdatenEntry(deleteStammdaten.record_id);
-    fetchAll();
-    setDeleteStammdaten(null);
+    try {
+      await LivingAppsService.deleteStammdatenEntry(deleteStammdaten.record_id);
+      fetchAll();
+      setDeleteStammdaten(null);
+    } catch { /* errorbus:emit already dispatched by callApi */ }
   };
 
   const handleCreateAngebot = async (fields: Angebotserstellung['fields']) => {
-    await LivingAppsService.createAngebotserstellungEntry(fields);
-    fetchAll();
+    try {
+      await LivingAppsService.createAngebotserstellungEntry(fields);
+      fetchAll();
+    } catch { /* errorbus:emit already dispatched by callApi */ }
   };
   const handleUpdateAngebot = async (fields: Angebotserstellung['fields']) => {
     if (!editAngebot) return;
-    await LivingAppsService.updateAngebotserstellungEntry(editAngebot.record_id, fields);
-    fetchAll();
-    setEditAngebot(null);
+    try {
+      await LivingAppsService.updateAngebotserstellungEntry(editAngebot.record_id, fields);
+      fetchAll();
+      setEditAngebot(null);
+    } catch { /* errorbus:emit already dispatched by callApi */ }
   };
   const handleDeleteAngebot = async () => {
     if (!deleteAngebot) return;
-    await LivingAppsService.deleteAngebotserstellungEntry(deleteAngebot.record_id);
-    if (selectedAngebot?.record_id === deleteAngebot.record_id) setSelectedAngebot(null);
-    fetchAll();
-    setDeleteAngebot(null);
+    try {
+      await LivingAppsService.deleteAngebotserstellungEntry(deleteAngebot.record_id);
+      if (selectedAngebot?.record_id === deleteAngebot.record_id) setSelectedAngebot(null);
+      fetchAll();
+      setDeleteAngebot(null);
+    } catch { /* errorbus:emit already dispatched by callApi */ }
   };
 
   // Ergebnis-JSON parsen für lesbare Vorschau
