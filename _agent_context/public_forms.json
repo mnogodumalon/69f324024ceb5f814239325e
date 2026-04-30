@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "stammdaten",
+      "app_id": "69f323f123ebf5651c7528e5",
+      "path": "/rest/apps/69f323f123ebf5651c7528e5/records",
+      "allowed_fields": [
+        "kunden_csv",
+        "ansprechpartner_csv",
+        "artikel_csv"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Stammdaten — Form"
+    },
+    {
+      "entity": "angebotserstellung",
+      "app_id": "69f323f5b914ad865158bdf9",
+      "path": "/rest/apps/69f323f5b914ad865158bdf9/records",
+      "allowed_fields": [
+        "ergebnis_json"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Angebotserstellung — Form"
+    }
+  ]
+}

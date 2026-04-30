@@ -1,0 +1,2 @@
+- Stammdaten (stammdaten): kunden_csv[string/textarea], ansprechpartner_csv[string/textarea], artikel_csv[string/textarea]
+- Angebotserstellung (angebotserstellung): anfrage_pdf[file], ergebnis_json[string/textarea]
