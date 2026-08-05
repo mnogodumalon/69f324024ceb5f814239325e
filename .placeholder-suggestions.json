@@ -1,0 +1,12 @@
+{
+  "AngebotserstellungDialog.tsx": {
+    "ergebnis_json": "Strukturierte JSON-Ausgabe des Angebots",
+    "dokumentname": "z. B. Angebot_2026_001"
+  },
+  "StammdatenDialog.tsx": {
+    "kunden_csv": "Name, Adresse, Stadt, Land, E-Mail pro Zeile",
+    "ansprechpartner_csv": "Vorname, Nachname, Titel, E-Mail, Telefon pro Zeile",
+    "artikel_csv": "Artikelnummer, Bezeichnung, Preis, Kategorie pro Zeile",
+    "lieferanschriften_csv": "Firma, Straße, PLZ, Stadt, Kontaktperson pro Zeile"
+  }
+}

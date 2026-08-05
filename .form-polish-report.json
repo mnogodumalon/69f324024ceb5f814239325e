@@ -1,0 +1,16 @@
+{
+  "entities": {
+    "Angebotserstellung": {
+      "placeholders_set": 2,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Konfigurationsfelder (JSON-Ausgabe, Dokumentname) — keine Preise, Mengen, Daten oder Lookup-Abhängigkeiten. Keine berechenbaren Größen."
+    },
+    "Stammdaten": {
+      "placeholders_set": 4,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "CSV-Import-Entity für Stammdaten (Kunden, Ansprechpartner, Artikel, Lieferanschriften) — nur Textareas mit strukturiertem Import. Keine numerischen oder zeitlichen Felder, keine Berechnungen möglich."
+    }
+  }
+}
